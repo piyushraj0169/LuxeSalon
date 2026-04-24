@@ -1,0 +1,75 @@
+:root {
+  --primary-color: #2c3e50;
+  --accent-color: #d4af37; /* Gold */
+  --light-bg: #f8f9fa;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+  background-color: var(--light-bg);
+}
+
+/* Custom Utilities for Animations and styling on top of Bootstrap */
+.hover-scale {
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.hover-scale:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.hero-section {
+  position: relative;
+  background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1920&q=80') center/cover;
+  color: white;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--accent-color) !important;
+}
+
+.btn-custom {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #bfa133;
+  transform: scale(1.05);
+  color: white;
+}
+
+.text-primary-theme {
+  color: var(--primary-color) !important;
+}
+
+.text-accent-theme {
+  color: var(--accent-color) !important;
+}
+
+.bg-primary-theme {
+  background-color: var(--primary-color) !important;
+}
+
+.bg-accent-theme {
+  background-color: var(--accent-color) !important;
+}
+
+.cart-badge {
+  font-size: 0.75rem;
+}
